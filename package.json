@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/cycjimmy/semantic-release-action#readme",
   "dependencies": {
-    "@actions/core": "^1.10.0",
+    "@actions/core": "^2.0.1",
     "@cycjimmy/awesome-js-funcs": "^4.0.8",
     "@semantic-release/changelog": "^6.0.1",
     "@semantic-release/git": "^10.0.1",
